@@ -1,0 +1,44 @@
+.avaluo-steps {
+  .step-indicator {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .step-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    opacity: 0.5;
+
+    &.active {
+      font-weight: 600;
+      opacity: 1;
+      color: var(--bs-primary);
+    }
+
+    &.completed {
+      opacity: 0.8;
+      color: var(--bs-success);
+    }
+
+    .step-number {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--bs-secondary-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+    }
+  }
+}
+.avaluo-container {
+  padding-top: 1.5rem; // evita choque con navbar
+  padding-bottom: 2rem;
+  max-width: 100%;
+}
